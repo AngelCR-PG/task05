@@ -1,0 +1,64 @@
+#contenedor{
+    padding: 15px;
+    border: 1px solid grey;
+}
+#cabecera{
+    display: flex;
+    justify-content: space-between; /*Separa el título del menu*/
+    align-items: center; /*Alinea verticalmente el bloque título con el bloque menú*/
+    padding: 30px;
+}
+#titulo h1, #titulo h2 {
+    margin: -6px; /*Quita el espacio de los títulos*/
+    line-height:1.2; /*Ajusta la distancia entre "star wars" y "películas"*/
+}
+#titulo{
+    font-size: 30px;
+    font-weight: bold;/*Pone en negrita*/
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /*Alinea el texto a la izquierda*/
+} 
+.separador {
+    margin-left: 60px; /*Crea el espacio grande entre los dos grupos*/
+}
+#menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end; /*Alinea todo el bloque a la derecha*/
+    align-items: center;
+    gap: 20px; /*Espacio normal entre cada enlace individual*/
+}
+#menu a{
+    text-decoration: none;
+    padding:5px;
+}
+.separador a:visited, .separador a:hover{
+    color:rgb(0, 0, 0);
+}
+#menu a:visited, #menu a:hover{
+    color:rgb(0, 0, 0);
+}
+hr{
+    color: grey;
+    border: 1px solid rgb(0, 0, 0);
+}
+#contenido{
+    margin: 15px;
+    padding: 20px;
+    border: 1px solid rgb(0, 0, 0);
+}
+#contenido img{
+    width: 25%;
+}
+.articulo h3{
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.articulo ol{
+    padding: 0px 15px;
+    display: flex;
+    flex-direction: column;
+}
